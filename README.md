@@ -14,3 +14,6 @@ This single-user version uses browser localStorage, not a server. Export/import 
 Streaming information is inherited from the supplied PDF, not freshly verified. Artwork is extracted from the supplied PDF; verify redistribution rights before public hosting. No external image calls or build dependencies.
 
 Validation: JavaScript syntax checked; browser interaction and Cloudflare deployment not independently tested.
+
+## Version 2: Discovery
+Search AniList from Discover anime, select a result, confirm episode counts per season, and add it to the same journal. AniList treats seasons as separate entries, so related season counts are shown for manual confirmation. New artwork uses AniList-hosted images and requires internet access. Search and images depend on third-party availability and terms. Manual entries are available if search fails. Version 2 backups include custom entries; version 1 backups remain importable. Existing browser progress is retained on the same origin. No backend or cross-device sync is included.

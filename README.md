@@ -1,3 +1,7 @@
+# V7 update
+
+No build command or new configuration. Replace repository files with this archive. Export a backup first. V7 adds an illustrated genre atlas, year-selectable recap, recommendation explanations, shared API caching and timeouts, and focus restoration. Existing storage keys are retained. Browser and live API tests remain unverified.
+
 # Jalen's Anime Watch List
 A static, dependency-free anime journal with all 16 entries and original supplied artwork extracted from the final PDF.
 

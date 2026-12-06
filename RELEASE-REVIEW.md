@@ -1,38 +1,18 @@
-# V6 release review
+# V7 — incremental release review
 
-Release decision: owner authorized proceeding without outside-review thresholds and accepted browser functionality provisionally. This is not a certified 96+/100 review. Two editorial perspectives are used below; neither represents an independent human reviewer. Numerical scores are withheld rather than invented.
+Acceptance target: both simulated reviewers >=95/100 in each of 30 sections. Not certified. This pass is source-reviewed, not independently rated or browser-tested. V6 scores remain historical editorial estimates; no new numerical scores are asserted without a complete reassessment.
 
-| Section | Website designer perspective | Anime fan perspective |
-|---|---|---|
-| Visual identity | Consistent theme and typography | Illustrated journal identity retained |
-| Artwork | Local originals and fallback | All 16 originals retained |
-| Navigation | Shortcuts and grouped tools | Collection and discovery accessible |
-| Homepage | Continue watching and shortcuts | Next episode visible |
-| Library | Search, sorting, status filters | Favorites and rankings |
-| Details | Shared card/detail pattern | Synopsis and notes |
-| Tracking | Season boundary handling | Essential Evangelion film tracked |
-| Franchises | Confirmation required | Branches and films require manual review |
-| Discovery | Search and filters | Live API not verified |
-| Recommendations | Weighted preferences and diversity | Genre-based, not comprehensive taste inference |
-| Tonight | Mood and time controls | Runtime estimates approximate |
-| Rankings | Comparison controls | Personal rather than community ranking |
-| Journal | Editable episode notes | Spoiler-marked notes |
-| Statistics | Activity visualization | Historical data starts at logging |
-| Achievements | Milestones | Optional engagement |
-| Collections | Editable shelves | Custom organization |
-| Radar | On-demand checks | No background notifications |
-| Journey | Genre connections | Not a full franchise graph |
-| Recap | Annual statistics | Limited to recorded history |
-| Sharing | Export and scorecards | Remote artwork may be blocked by CORS |
-| Mobile | Responsive CSS | Device testing waived |
-| Accessibility | Labels, selection states, skip link | Assistive technology testing not performed |
-| Performance | Bundled assets and caching | Live API latency unverified |
-| Offline | Service worker and bounded image cache | Remote art requires first online load |
-| Data integrity | Normalization and backup | Local-only persistence |
-| Errors | Image fallback and feedback | Third-party outages possible |
-| Architecture | Separate scripts and styles | Catalog editable |
-| Deployment | Static root | No keys or backend |
-| Authenticity | Completion caveats | Streaming and complex orders unverified |
-| Cohesion | Shared theme and navigation | Personal gift identity retained |
+## Changes verified by source inspection
+- Journey: illustrated genre atlas, status and completion counts, journal navigation.
+- Recap: selectable years, monthly totals, estimated duration, most watched; excludes marked adjustments.
+- Recommendations: visible genre-based reasons where rated evidence exists.
+- API: shared search and companion request cache, concurrent deduplication, timeout, rate-limit message.
+- Accessibility: restore focus after detail redraw.
+- Data: validate top-level saved state, null-prototype taste aggregation, report companion storage failures.
+- Deployment: unchanged static site; new module included in service worker precache.
 
-Checks performed for this package: Node syntax checks for every JavaScript file, PIL verification of all 16 original images, archive integrity check. No live browser or Cloudflare deployment certification. Prior V6 working changes are retained. No claim that every section exceeds 95/100.
+## Remaining gaps
+Franchise management still needs human confirmation; atlas is genre-based rather than a full graph; recommendations remain heuristic; modal error handling still uses native alerts; no live API or browser verification. No cross-device sync. All other V6 functionality is retained by source inheritance, not certified regression-free. The 95 target remains open.
+
+## Validation
+All JavaScript files pass node --check. Original artwork retained byte-for-byte. Archive integrity checked. No external setup or user input needed.

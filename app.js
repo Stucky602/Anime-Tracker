@@ -2,7 +2,7 @@
 const $=s=>document.querySelector(s), key='jalen-journal-v1';
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const total=a=>a.seasons.reduce((x,y)=>x+y,0);const defaults=()=>({watched:0,status:'Not started',score:0,notes:'',favorite:false,rank:0,date:'',film:false});
-let state={};try{state=JSON.parse(localStorage.getItem(key)||'{}')||{}}catch{}let view='all',current=null;
+let state={};try{state=JSON.parse(localStorage.getItem(key)||'{}')||{};if(typeof state!=="object"||Array.isArray(state))state={}}catch{}let view='all',current=null;
 function record(a){return {...defaults(),...state[a.id]}}
 function save(a,patch){const before=record(a); state[a.id]={...before,...patch}; if(typeof journalEvent==='function')journalEvent(a,before,state[a.id]);try{localStorage.setItem(key,JSON.stringify(state))}catch{alert('Browser storage unavailable. Export your journal to preserve changes.')}render()}
 function position(a,n){let s=0;while(s<a.seasons.length-1&&n>a.seasons[s]){n-=a.seasons[s];s++}return [s,n]}
